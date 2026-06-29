@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#FFE4F2"
+    android:gravity="center"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="🌸 My Happy Space 🌸"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FF4FA3"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/journalEntry"
+        android:hint="How are you feeling today? 💭"
+        android:gravity="top"
+        android:padding="15dp"
+        android:background="#FFFFFF"
+        android:textColor="#FF4FA3"
+        android:textColorHint="#FF9ED1"
+        android:minLines="5"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/saveJournalBtn"
+        android:text="Save Journal Entry 💾"
+        app:backgroundTint="#FF9ED1"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/moodBtn"
+        android:text="Add Mood Today 💖"
+        app:backgroundTint="#D7B8FF"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/viewJournalsBtn"
+        android:text="View My Journals 📖"
+        app:backgroundTint="#B8E0FF"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
